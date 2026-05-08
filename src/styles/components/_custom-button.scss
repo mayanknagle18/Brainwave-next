@@ -1,0 +1,91 @@
+.bw_btn {  
+    font-family: var(--font-poppins), sans-serif;
+    font-size: 17px; 
+    padding: 12px 22px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    &:hover { 
+        transform: translateY(-2px);
+    }
+}
+.bw_dark_btn {
+    background-color: $black-light-color;
+    color: $white-color;
+    &:hover { 
+        background-color: $black-color;
+    }
+}
+.bw_btn_link {
+    font-size: 21px;
+    line-height: 32px; 
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 0;
+}
+.bw_danger_btn {
+    color: $white-color;
+    background-color: $secondary-color-2;
+    &:hover {
+        background-color: $secondary-color-3;
+    }
+}
+.bw_light_primary_btn {
+    background-color: $light-primary-color-2;
+    color: $primary-color;
+}
+.bw_primary_btn {
+    background-color: $primary-color;
+    color: $white-color;
+    &:hover { 
+        background-color: $primary-color-dark;
+    }
+}
+.bw_light_btn {
+    background-color: transparent;
+    color: $black-light-color;
+    &:hover { 
+        background-color: $light-gray-color;
+    }
+}
+.bw_white_btn {
+    background-color: $white-color;
+    color: $black-light-color;
+    &:hover { 
+        background-color: $light-gray-color;
+    }
+}
+.bw_login_nav {
+    display: block;
+    &:hover {
+        color: $white-color;
+    }
+}
+@media (max-width: 1199px) {
+    .bw_btn {  
+        font-size: 16px; 
+        padding: 10px 20px;
+    }
+    .bw_btn_link {
+        font-size: 19px;
+        line-height: 29px;
+        gap: 12px;
+    }
+}
+@media (max-width: 991px) {
+    .bw_btn {  
+        font-size: 15px; 
+    }
+}
+@media (max-width: 767px) {  
+    .bw_btn_link {
+        font-size: 17px;
+        line-height: 27px;
+        gap: 10px;
+    }
+}
